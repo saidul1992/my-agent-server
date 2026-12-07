@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: my-agent
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "7860"
+      - key: MY_AGENT_PIN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GITHUB_TOKEN
+        sync: false
+      - key: DELTA1_API_KEY
+        sync: false
+      - key: DELTA1_API_SECRET
+        sync: false
+      - key: DELTA2_API_KEY
+        sync: false
+      - key: DELTA2_API_SECRET
+        sync: false
